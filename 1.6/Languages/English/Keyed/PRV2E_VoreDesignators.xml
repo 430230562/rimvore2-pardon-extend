@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PRV2E.Designator.InvalidTarget>Only eligible pawns can be marked.</PRV2E.Designator.InvalidTarget>
+  <PRV2E.Designator.Fatal.Label>Mark for fatal vore</PRV2E.Designator.Fatal.Label>
+  <PRV2E.Designator.Fatal.Desc>Mark a downed enemy for colonists to fatally vore.</PRV2E.Designator.Fatal.Desc>
+  <PRV2E.Designator.Capture.Label>Store/heal and capture</PRV2E.Designator.Capture.Label>
+  <PRV2E.Designator.Capture.Desc>Mark a downed humanoid enemy for storage or healing vore and capture them as a prisoner.</PRV2E.Designator.Capture.Desc>
+  <PRV2E.Designator.Heal.Label>Mark for healing vore</PRV2E.Designator.Heal.Label>
+  <PRV2E.Designator.Heal.Desc>Mark an injured colonist for another colonist to heal through vore.</PRV2E.Designator.Heal.Desc>
+</LanguageData>

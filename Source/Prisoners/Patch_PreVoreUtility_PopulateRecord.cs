@@ -17,6 +17,8 @@ namespace PRV2E
         {
             try
             {
+                DesignatedVoreUtility.HandleVoreStarted(record);
+
                 Pawn prey = record?.Prey;
                 if(prey == null || !prey.IsPrisonerOfColony || !prey.IsPrisonerVoreTransfer())
                 {

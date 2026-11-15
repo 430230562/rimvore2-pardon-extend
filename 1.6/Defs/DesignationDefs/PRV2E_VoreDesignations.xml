@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignationDef>
+    <defName>PRV2E_VoreFatal</defName>
+    <texturePath>UI/DevourFatal</texturePath>
+    <targetType>Thing</targetType>
+  </DesignationDef>
+  <DesignationDef>
+    <defName>PRV2E_VoreCapture</defName>
+    <texturePath>UI/DevourEndo</texturePath>
+    <targetType>Thing</targetType>
+  </DesignationDef>
+  <DesignationDef>
+    <defName>PRV2E_VoreHeal</defName>
+    <texturePath>UI/DevourHeal</texturePath>
+    <targetType>Thing</targetType>
+  </DesignationDef>
+</Defs>

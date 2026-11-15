@@ -29,6 +29,7 @@ namespace PRV2E
             foreach(Map map in Find.Maps)
             {
                 PrisonerVoreUtility.ProcessMap(map);
+                DesignatedVoreUtility.ProcessMap(map);
             }
         }
     }

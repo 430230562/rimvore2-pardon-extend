@@ -14,6 +14,9 @@ namespace PRV2E
 
         public static PrisonerInteractionModeDef PRV2E_InBodyCell;
         public static PrisonerInteractionModeDef PRV2E_ConvertMaterial;
+        public static DesignationDef PRV2E_VoreFatal;
+        public static DesignationDef PRV2E_VoreCapture;
+        public static DesignationDef PRV2E_VoreHeal;
 
         static PRV2E_DefOf()
         {
