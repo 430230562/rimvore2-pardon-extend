@@ -2,6 +2,8 @@
 
 这是 **RimVore2** 的一个 **submod** —— **RimVore2 pardon's Extend (PRV2E)** 的储存库。
 
+添加作者QQ以获取更多信息: [pardon](https://qm.qq.com/cgi-bin/qm/qr?k=cLo1ADJ9JXgaF5CbHfTQxgPvoGM5UnaU)
+
 English version: [README.md](README.md)
 
 ---
