@@ -22,26 +22,15 @@
     </value>
   </Operation>
 
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/RimVore2.RollPresetDef[defName="IncreaseNeed_Prey_Comfort"]</xpath>
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/RimVore2.VoreStageDef[partGoal="Pleasure"]/onCycle/rollPresets</xpath>
     <value>
-      <RimVore2.RollPresetDef>
-        <defName>IncreaseNeed_Prey_Comfort</defName>
-        <successChance>0.6</successChance>
-        <strength>0.01~0.03</strength>
-        <actionsOnSuccess>
-          <li Class="RimVore2.RollAction_IncreaseNeed">
-            <target>Prey</target>
-            <need>Comfort</need>
-          </li>
-          <li Class="RimVore2.RollAction_IncreaseNeed">
-            <target>Prey</target>
-            <need>Rest</need>
-          </li>
-        </actionsOnSuccess>
-      </RimVore2.RollPresetDef>
+      <li>IncreaseNeed_Prey_Rest</li>
     </value>
   </Operation>
+</Patch>
 
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/RimVore2.RollPresetDef[defName="ConvertNutritionToContainerItem"]</xpath>
