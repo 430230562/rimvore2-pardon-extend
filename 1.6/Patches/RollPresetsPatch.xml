@@ -22,16 +22,6 @@
     </value>
   </Operation>
 
-<?xml version="1.0" encoding="utf-8"?>
-<Patch>
-  <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/RimVore2.VoreStageDef[partGoal="Pleasure"]/onCycle/rollPresets</xpath>
-    <value>
-      <li>IncreaseNeed_Prey_Rest</li>
-    </value>
-  </Operation>
-</Patch>
-
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/RimVore2.RollPresetDef[defName="ConvertNutritionToContainerItem"]</xpath>
     <value>
